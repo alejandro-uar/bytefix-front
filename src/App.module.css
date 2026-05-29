@@ -1,0 +1,72 @@
+:root {
+    --bg-primary: #0a0e17;
+    --bg-secondary: #111827;
+    --border: rgba(255, 255, 255, 0.08);
+    --text-primary: #f1f5f9;
+    --text-secondary: #94a3b8;
+    --accent-primary: #00b4d8;
+    --danger: #ef4444;
+}
+
+:global(*) {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:global(html) {
+    scroll-behavior: smooth;
+}
+
+:global(body) {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+:global(#root) {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+:global(::-webkit-scrollbar) {
+    width: 8px;
+}
+
+:global(::-webkit-scrollbar-track) {
+    background: var(--bg-primary);
+}
+
+:global(::-webkit-scrollbar-thumb) {
+    background: var(--border);
+    border-radius: 4px;
+}
+
+:global(::-webkit-scrollbar-thumb:hover) {
+    background: var(--text-secondary);
+}
+
+.app {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}

@@ -1,0 +1,30 @@
+.containerAppoint {
+    min-height: 100vh;
+    padding: 80px 24px 40px;
+    background: var(--bg-primary);
+}
+
+.header {
+    max-width: 800px;
+    margin: 0 auto 32px;
+}
+
+.title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 4px;
+}
+
+.subtitle {
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+}
+
+.containerCards {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
